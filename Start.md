@@ -1,19 +1,22 @@
-## 🎀 Installing
-
-To install phazor.js (pjs) need to paste this code intro header of website
-```html
-<script id="phazorJS" src="http://pjs.boomhost.ml/pjs/stable.js"></script> 
-```
-
-Done!
-
-## ⚙️ First Script
-
-Creating script tag in body **AFTER HEADER**
-
-```html
+## 💖 Installing
+Recommended script for 100% work
+```HTML
 <script>
-pjs.alert("My first code") // Creatint alert promt.
-pjs.clog("Check 1 Passed") // logging to console.
+var importpjs = document.createElement('script');
+importpjs.src = "https://pjs.boomhost.ml/pjs/stable.js";
+importpjs.onload = function () {
+    // You script will be here
+};
+document.head.appendChild(importpjs);
 </script>
 ```
+## ⚙️ Scripting
+You can make own scripta with all other plugins in onload function
+But here is phazor script.
+
+```JS
+pjs.alert('This is popup window')
+pjs.clog('this is console log')
+```
+Paste script with phazor only in onload function (u can use other import version but we recommend this)
+Done
