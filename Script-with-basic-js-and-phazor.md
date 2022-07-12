@@ -34,3 +34,10 @@ Creating basic js with phazor
 console.log(pjs.random(1,3))
 ```
 Log on console random number from 1 to 3
+
+## 🎀 Note's
+
+You can import phazor by script
+<script src="https://pjs.boomhost.ml/pjs/stable.js></script>
+But we recommend for slow hostings use this.
+And yes u can paste in onload function everything what u need
