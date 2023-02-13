@@ -3,7 +3,7 @@ Recommended script for 100% work
 ```HTML
 <script>
 var importpjs = document.createElement('script');
-importpjs.src = "https://pjs.boomhost.ml/pjs/stable.js";
+importpjs.src = "https://phazor.js.org/pjs/stable.js";
 importpjs.onload = function () {
     // You script will be here
 };
